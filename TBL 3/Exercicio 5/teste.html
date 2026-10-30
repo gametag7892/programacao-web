@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Provocando Erro de CORS</title>
+</head>
+<body>
+    <h1>Testando CORS</h1>
+    <script>
+        // Tentando acessar uma API a partir de um arquivo local
+        fetch('http://localhost:3000/usuarios')
+            .then(res => res.json())
+            .then(data => console.log(data))
+            .catch(err => console.error("Erro de CORS gerado:", err));
+    </script>
+</body>
+</html>
